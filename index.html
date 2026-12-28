@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Generative AI Tools to Learn in 2027</title>
+<meta name="description" content="Compare RAG, LangChain, LlamaIndex, vector databases and AI agents on an interactive AI stack map.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f2faf8;--card:#fff;--ink:#12302e;--teal:#0f9d8a;--violet:#7c4dff;--pink:#f4538a;--sky:#16a8d8;--amber:#ffb020}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1d1c;--card:#16302e;--ink:#eafaf6}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+a{color:inherit}
+.wrap{width:min(1080px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 0}
+.logo{font-size:1.3rem;font-weight:800;text-decoration:none}
+.logo i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:3px;background:var(--teal)}
+.logo i:nth-child(2){background:var(--violet)}.logo i:nth-child(3){background:var(--pink)}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-weight:600}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline 3px var(--pink)}
+h1{font-size:clamp(2.3rem,6.5vw,4.6rem);font-weight:800;max-width:17ch;margin:48px 0 16px}
+h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:18px}
+section{padding:48px 0;scroll-margin-top:80px}
+.btn{font:600 1rem 'DM Sans',sans-serif;display:inline-block;background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:40px;padding:10px 20px;cursor:pointer;text-decoration:none;box-shadow:3px 3px 0 var(--ink);transition:.15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.btn.on{background:var(--amber);color:#12302e}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+.box{background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:22px;box-shadow:6px 6px 0 var(--ink)}
+.metro{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin:34px 0 22px}
+.metro:before{content:"";position:absolute;left:10%;right:10%;top:23px;height:12px;border-radius:9px;background:linear-gradient(90deg,var(--teal),var(--sky),var(--violet),var(--pink),var(--amber))}
+.stop{position:relative;background:none;border:0;color:var(--ink);font:600 .95rem 'DM Sans',sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px}
+.stop b{width:58px;height:58px;border-radius:50%;background:var(--card);border:6px solid var(--c);display:grid;place-items:center;font-size:1.4rem;transition:.25s}
+.stop[aria-pressed=true] b{background:var(--c);transform:scale(1.25)}
+#train{position:absolute;top:-30px;left:10%;font-size:1.7rem;transform:translateX(-50%);transition:left .6s,top .6s}
+#info h3{font-size:1.5rem;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-top:12px solid var(--c);border-radius:18px;padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:.2s}
+.card:hover{transform:rotate(-1.2deg) translateY(-5px);box-shadow:7px 7px 0 var(--c)}
+.card h3{font-size:1.3rem}
+.card strong{margin-top:auto}
+[hidden]{display:none!important}
+#ticket{border-style:dashed}
+footer{background:#12302e;color:#eafaf6;padding:44px 0 24px;margin-top:40px;border-top:10px solid var(--amber)}
+footer a{display:block;margin:7px 0;text-underline-offset:4px}
+@media(max-width:640px){
+nav{font-size:.9rem;gap:12px}
+header{position:static}
+.metro{grid-template-columns:1fr;grid-auto-rows:92px;margin-left:36px}
+.metro:before{left:23px;right:auto;width:12px;height:80%;top:10%;background:linear-gradient(var(--teal),var(--sky),var(--violet),var(--pink),var(--amber))}
+.stop{flex-direction:row;gap:18px}
+#train{left:-20px;top:10%;margin-top:-22px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top"><i></i><i></i><i></i> AI Stack Metro</a>
+<nav><a href="#map">Map</a><a href="#tools">Tools</a><a href="#plan">My route</a><a href="#courses">Courses</a><a href="#blogs">Blogs</a></nav>
+</div></header>
+
+<main class="wrap" id="top">
+<h1>Best Generative AI Tools to Learn in 2027</h1>
+<p>RAG, LangChain, LlamaIndex, vector databases and AI agents, compared on one metro map. Tap a station to hop on.</p>
+
+<section id="map" style="padding-top:20px">
+<div class="metro" id="metro"><span id="train" aria-hidden="true">🚆</span></div>
+<div class="box" id="info" aria-live="polite"></div>
+<div class="row"><button class="btn on" id="next">Ride to the next stop</button>
+<a class="btn" href="https://www.justacademy.co/blog-detail/best-generative-ai-tools-to-learn-in-2027-rag-langchain-llamaindex-vector-databases-and-ai-agents-compared" target="_blank" rel="noopener">Read the full comparison</a></div>
+</section>
+
+<section id="tools">
+<h2>Compare the tools</h2>
+<div class="row" id="filters">
+<button class="btn on" data-f="all">All tools</button><button class="btn" data-f="build">Frameworks</button><button class="btn" data-f="store">Vector stores</button><button class="btn" data-f="act">Agents</button>
+</div>
+<div class="grid" id="cards"></div>
+</section>
+
+<section id="plan">
+<h2>Where do you want to go?</h2>
+<div class="row" id="goals">
+<button class="btn">Chat with documents</button><button class="btn">Flows with approvals</button><button class="btn">A team of agents</button><button class="btn">I am just starting</button>
+</div>
+<div class="box" id="ticket" aria-live="polite">Pick a destination to print your learning ticket 🎫</div>
+</section>
+
+<section id="courses">
+<h2>Courses to board next</h2>
+<div class="grid">
+<a class="card" style="--c:var(--violet)" href="https://www.justacademy.co/ai-course/generative-ai-course-llm-apps-rag" target="_blank" rel="noopener"><h3>Generative AI Course</h3><p>Build LLM apps with RAG and vector databases.</p><strong>View the AI course</strong></a>
+<a class="card" style="--c:var(--teal)" href="https://www.justacademy.co/course-detail/bangalore/python-training-in-bangalore" target="_blank" rel="noopener"><h3>Python Training in Bangalore</h3><p>Build the base you need before adding AI.</p><strong>View Python training</strong></a>
+<a class="card" style="--c:var(--pink)" href="https://www.justacademy.co/job-bootcamp-detail/bangalore/mern-product-engineering-bootcamp-in-bangalore-react-and-nodejs-startup-application-development-program" target="_blank" rel="noopener"><h3>MERN Product Engineering Bootcamp</h3><p>React and Node.js through startup-style projects.</p><strong>View the bootcamp</strong></a>
+</div>
+</section>
+
+<section id="blogs">
+<h2>Read along the way</h2>
+<div class="grid">
+<a class="card" style="--c:var(--amber)" href="https://www.justacademy.co/blog-detail/best-generative-ai-tools-to-learn-in-2027-rag-langchain-llamaindex-vector-databases-and-ai-agents-compared" target="_blank" rel="noopener"><h3>Best Generative AI Tools to Learn in 2027</h3><strong>Read the AI tools guide</strong></a>
+<a class="card" style="--c:var(--sky)" href="https://www.justacademy.co/blog-detail/python-projects-for-beginners-to-build-a-developer-portfolio" target="_blank" rel="noopener"><h3>Python Projects for Beginners to Build a Portfolio</h3><strong>Read the Python guide</strong></a>
+<a class="card" style="--c:var(--teal)" href="https://www.justacademy.co/blog-detail/mern-stack-with-nextjs-roadmap-2027-skills-tools-full-stack-projects-and-career-opportunities" target="_blank" rel="noopener"><h3>MERN Stack with Next.js Roadmap 2027</h3><strong>Read the MERN roadmap</strong></a>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap grid">
+<div><h3>AI Stack Metro</h3><p>Learn the ideas first: retrieval, embeddings, tool calling and evaluation.</p></div>
+<div><h3>Courses</h3>
+<a href="https://www.justacademy.co/ai-course/generative-ai-course-llm-apps-rag">Generative AI course</a>
+<a href="https://www.justacademy.co/course-detail/bangalore/python-training-in-bangalore">Python training</a>
+<a href="https://www.justacademy.co/job-bootcamp-detail/bangalore/mern-product-engineering-bootcamp-in-bangalore-react-and-nodejs-startup-application-development-program">MERN bootcamp</a></div>
+<div><h3>Blogs</h3>
+<a href="https://www.justacademy.co/blog-detail/best-generative-ai-tools-to-learn-in-2027-rag-langchain-llamaindex-vector-databases-and-ai-agents-compared">Generative AI tools</a>
+<a href="https://www.justacademy.co/blog-detail/python-projects-for-beginners-to-build-a-developer-portfolio">Python projects</a>
+<a href="https://www.justacademy.co/blog-detail/mern-stack-with-nextjs-roadmap-2027-skills-tools-full-stack-projects-and-career-opportunities">MERN roadmap</a></div>
+</div>
+<p class="wrap" style="margin-top:26px">Tools change fast, so check current versions and pricing. <a href="#top">Back to top</a></p>
+</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const stops=[
+['🧠','Model','--teal','Reads and writes text, code or images. Examples: GPT, Claude, Gemini and open-weight models. Start by calling one with its SDK.'],
+['🔎','RAG','--sky','Finds the right pages and hands them to the model before it answers. Learn chunking, reranking and testing.'],
+['🗂️','Vectors','--violet','Vector databases store embeddings and find similar meaning. Start with Chroma, then try pgvector.'],
+['🔗','Frameworks','--pink','LlamaIndex shines with documents. LangChain connects providers and tools. LangGraph runs multi-step flows.'],
+['🤖','Agents','--amber','The model picks actions and uses tools. Add step limits, spending limits and human approval.']];
+let cur=0;
+function go(i){
+cur=i;
+document.querySelectorAll('.stop').forEach((s,n)=>s.setAttribute('aria-pressed',n==i));
+const t=$('train'),p=10+i*20+'%',m=matchMedia('(max-width:640px)').matches;
+t.style.left=m?'':p;t.style.top=m?p:'';
+$('info').innerHTML=`<h3>Stop ${i+1} of 5: ${stops[i][1]}</h3><p>${stops[i][3]}</p>`;
+}
+stops.forEach((s,i)=>{
+const b=document.createElement('button');b.className='stop';b.style.setProperty('--c',`var(${s[2]})`);
+b.innerHTML=`<b>${s[0]}</b>${s[1]}`;b.onclick=()=>go(i);$('metro').append(b);
+});
+$('next').onclick=()=>go((cur+1)%5);
+addEventListener('resize',()=>go(cur));
+go(0);
+
+const tools=[
+['build','LangChain','--teal','Apps that use many providers and integrations.','One simple prompt is all you need.'],
+['build','LangGraph','--teal','Saved state, branching, pause and resume.','Your flow is a straight line.'],
+['build','LlamaIndex','--violet','Question answering over large piles of files.','You have no documents to search.'],
+['store','Chroma','--pink','Learning and quick prototypes.','You need heavy production scale.'],
+['store','pgvector','--sky','Teams already using PostgreSQL.','Vector search is your biggest workload.'],
+['store','Pinecone','--sky','A fully managed cloud service.','Data must stay on your machines.'],
+['store','Qdrant','--pink','Search with detailed filtering.','You cannot run another system.'],
+['act','CrewAI','--amber','Quick prototypes of agents with roles.','Fixed code can do the job.']];
+$('cards').innerHTML=tools.map(t=>`<article class="card" data-t="${t[0]}" style="--c:var(${t[2]})"><h3>${t[1]}</h3><p><b>Good for:</b> ${t[3]}</p><p><b>Think twice if:</b> ${t[4]}</p></article>`).join('');
+function pick(group,btn){group.querySelectorAll('.btn').forEach(x=>x.classList.toggle('on',x==btn))}
+$('filters').onclick=e=>{
+const f=e.target.dataset.f;if(!f)return;pick($('filters'),e.target);
+document.querySelectorAll('[data-t]').forEach(c=>c.hidden=f!='all'&&c.dataset.t!=f);
+};
+const routes=['Python → model SDK → LlamaIndex → Chroma → 30 test questions','Python → model SDK → LangGraph → pgvector → human approval step','Python → model SDK → CrewAI → three tools → step and spending limits','Python → Git → calling APIs → one model SDK → a tiny finished project'];
+[...$('goals').children].forEach((b,i)=>b.onclick=()=>{
+pick($('goals'),b);
+$('ticket').innerHTML=`<h3>🎫 Your route: ${b.textContent}</h3><p>${routes[i]}</p>`;
+});
+</script>
+</body>
+</html>
